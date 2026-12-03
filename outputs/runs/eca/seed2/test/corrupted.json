@@ -1,0 +1,236 @@
+[
+  {
+    "corruption": "motion_blur",
+    "severity": 1,
+    "held_out": false,
+    "accuracy": 0.9123337363966143,
+    "macro_f1": 0.9003037849416291,
+    "recall": {
+      "Earthquake": 0.7573221757322176,
+      "Fire": 0.9403669724770642,
+      "Flood": 0.9482071713147411,
+      "Normal": 0.9266247379454927
+    }
+  },
+  {
+    "corruption": "motion_blur",
+    "severity": 2,
+    "held_out": false,
+    "accuracy": 0.8295042321644498,
+    "macro_f1": 0.8036285000538537,
+    "recall": {
+      "Earthquake": 0.5188284518828452,
+      "Fire": 0.944954128440367,
+      "Flood": 0.8665338645418327,
+      "Normal": 0.8406708595387841
+    }
+  },
+  {
+    "corruption": "motion_blur",
+    "severity": 3,
+    "held_out": false,
+    "accuracy": 0.7309552599758162,
+    "macro_f1": 0.6865454687441387,
+    "recall": {
+      "Earthquake": 0.29707112970711297,
+      "Fire": 0.9495412844036697,
+      "Flood": 0.7669322709163346,
+      "Normal": 0.710691823899371
+    }
+  },
+  {
+    "corruption": "gaussian_noise",
+    "severity": 1,
+    "held_out": false,
+    "accuracy": 0.8464328899637243,
+    "macro_f1": 0.8468858758500172,
+    "recall": {
+      "Earthquake": 0.8368200836820083,
+      "Fire": 0.963302752293578,
+      "Flood": 0.9840637450199203,
+      "Normal": 0.59958071278826
+    }
+  },
+  {
+    "corruption": "gaussian_noise",
+    "severity": 2,
+    "held_out": false,
+    "accuracy": 0.713422007255139,
+    "macro_f1": 0.6999859544753412,
+    "recall": {
+      "Earthquake": 0.5899581589958159,
+      "Fire": 0.8899082568807339,
+      "Flood": 0.9681274900398407,
+      "Normal": 0.34591194968553457
+    }
+  },
+  {
+    "corruption": "gaussian_noise",
+    "severity": 3,
+    "held_out": false,
+    "accuracy": 0.5550181378476421,
+    "macro_f1": 0.5224073300296561,
+    "recall": {
+      "Earthquake": 0.3389121338912134,
+      "Fire": 0.5527522935779816,
+      "Flood": 0.9661354581673307,
+      "Normal": 0.23270440251572327
+    }
+  },
+  {
+    "corruption": "low_light",
+    "severity": 1,
+    "held_out": false,
+    "accuracy": 0.8675937122128174,
+    "macro_f1": 0.8651365625274159,
+    "recall": {
+      "Earthquake": 0.8493723849372385,
+      "Fire": 0.8371559633027523,
+      "Flood": 0.9023904382470119,
+      "Normal": 0.8679245283018868
+    }
+  },
+  {
+    "corruption": "low_light",
+    "severity": 2,
+    "held_out": false,
+    "accuracy": 0.6438935912938332,
+    "macro_f1": 0.6489415127957834,
+    "recall": {
+      "Earthquake": 0.5188284518828452,
+      "Fire": 0.573394495412844,
+      "Flood": 0.5059760956175299,
+      "Normal": 0.9161425576519916
+    }
+  },
+  {
+    "corruption": "low_light",
+    "severity": 3,
+    "held_out": false,
+    "accuracy": 0.3186215235792019,
+    "macro_f1": 0.1742251925499869,
+    "recall": {
+      "Earthquake": 0.012552301255230125,
+      "Fire": 0.0963302752293578,
+      "Flood": 0.021912350597609563,
+      "Normal": 0.9874213836477987
+    }
+  },
+  {
+    "corruption": "jpeg",
+    "severity": 1,
+    "held_out": false,
+    "accuracy": 0.9195888754534461,
+    "macro_f1": 0.9190161319347923,
+    "recall": {
+      "Earthquake": 0.9163179916317992,
+      "Fire": 0.9059633027522935,
+      "Flood": 0.8924302788844621,
+      "Normal": 0.9622641509433962
+    }
+  },
+  {
+    "corruption": "jpeg",
+    "severity": 2,
+    "held_out": false,
+    "accuracy": 0.909310761789601,
+    "macro_f1": 0.9104857435510849,
+    "recall": {
+      "Earthquake": 0.9163179916317992,
+      "Fire": 0.8922018348623854,
+      "Flood": 0.8764940239043825,
+      "Normal": 0.9559748427672956
+    }
+  },
+  {
+    "corruption": "jpeg",
+    "severity": 3,
+    "held_out": false,
+    "accuracy": 0.8845223700120919,
+    "macro_f1": 0.8845950996063486,
+    "recall": {
+      "Earthquake": 0.9037656903765691,
+      "Fire": 0.8486238532110092,
+      "Flood": 0.8326693227091634,
+      "Normal": 0.9622641509433962
+    }
+  },
+  {
+    "corruption": "fog",
+    "severity": 1,
+    "held_out": true,
+    "accuracy": 0.9044740024183797,
+    "macro_f1": 0.9002226893127306,
+    "recall": {
+      "Earthquake": 0.8619246861924686,
+      "Fire": 0.963302752293578,
+      "Flood": 0.9760956175298805,
+      "Normal": 0.7966457023060797
+    }
+  },
+  {
+    "corruption": "fog",
+    "severity": 2,
+    "held_out": true,
+    "accuracy": 0.8041112454655381,
+    "macro_f1": 0.7912401145785282,
+    "recall": {
+      "Earthquake": 0.6652719665271967,
+      "Fire": 0.963302752293578,
+      "Flood": 0.9322709163346613,
+      "Normal": 0.5932914046121593
+    }
+  },
+  {
+    "corruption": "fog",
+    "severity": 3,
+    "held_out": true,
+    "accuracy": 0.6457073760580411,
+    "macro_f1": 0.5881271024695398,
+    "recall": {
+      "Earthquake": 0.26359832635983266,
+      "Fire": 0.9678899082568807,
+      "Flood": 0.8306772908366534,
+      "Normal": 0.3480083857442348
+    }
+  },
+  {
+    "corruption": "low_resolution",
+    "severity": 1,
+    "held_out": true,
+    "accuracy": 0.8917775090689238,
+    "macro_f1": 0.8771504891930534,
+    "recall": {
+      "Earthquake": 0.702928870292887,
+      "Fire": 0.9357798165137615,
+      "Flood": 0.9143426294820717,
+      "Normal": 0.9224318658280922
+    }
+  },
+  {
+    "corruption": "low_resolution",
+    "severity": 2,
+    "held_out": true,
+    "accuracy": 0.7926239419588875,
+    "macro_f1": 0.7636838684639272,
+    "recall": {
+      "Earthquake": 0.4560669456066946,
+      "Fire": 0.9380733944954128,
+      "Flood": 0.8286852589641435,
+      "Normal": 0.790356394129979
+    }
+  },
+  {
+    "corruption": "low_resolution",
+    "severity": 3,
+    "held_out": true,
+    "accuracy": 0.658403869407497,
+    "macro_f1": 0.5766315199492957,
+    "recall": {
+      "Earthquake": 0.09205020920502092,
+      "Fire": 0.9587155963302753,
+      "Flood": 0.7211155378486056,
+      "Normal": 0.6016771488469602
+    }
+  }
+]

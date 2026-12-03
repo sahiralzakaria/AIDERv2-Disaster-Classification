@@ -1,0 +1,61 @@
+{
+  "mean": [
+    0.4536,
+    0.4535,
+    0.4315
+  ],
+  "std": [
+    0.246,
+    0.2412,
+    0.2605
+  ],
+  "counts": {
+    "official": {
+      "train": {
+        "Earthquake": 1927,
+        "Fire": 3509,
+        "Flood": 4063,
+        "Normal": 3900
+      },
+      "val": {
+        "Earthquake": 239,
+        "Fire": 439,
+        "Flood": 505,
+        "Normal": 487
+      },
+      "test": {
+        "Earthquake": 239,
+        "Fire": 436,
+        "Flood": 502,
+        "Normal": 477
+      }
+    },
+    "clean": {
+      "train": {
+        "Earthquake": 1896,
+        "Fire": 1431,
+        "Flood": 3919,
+        "Normal": 2952
+      },
+      "val": {
+        "Earthquake": 235,
+        "Fire": 216,
+        "Flood": 495,
+        "Normal": 402
+      },
+      "test": {
+        "Earthquake": 239,
+        "Fire": 436,
+        "Flood": 502,
+        "Normal": 477
+      }
+    }
+  },
+  "removed": {
+    "val duplicating test": 322,
+    "train duplicating test": 2502,
+    "train duplicating val": 699
+  },
+  "removed_with_different_label": 42,
+  "borderline_not_removed": 1931
+}

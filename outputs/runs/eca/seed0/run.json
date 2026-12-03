@@ -1,0 +1,38 @@
+{
+  "config": {
+    "name": "eca",
+    "manifest": "clean",
+    "image_size": 224,
+    "widths": [
+      32,
+      64,
+      128,
+      192,
+      256
+    ],
+    "attention": true,
+    "dropout": 0.3,
+    "degrade_prob": 0.0,
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 64,
+    "workers": 4,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "warmup_epochs": 3,
+    "label_smoothing": 0.05,
+    "amp": true
+  },
+  "seed": 0,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "parameters": 1951414,
+  "train_images": 10198,
+  "val_images": 1348,
+  "class_weights": [
+    1.1596003770828247,
+    1.3347738981246948,
+    0.8065659403800964,
+    0.9293286800384521
+  ]
+}

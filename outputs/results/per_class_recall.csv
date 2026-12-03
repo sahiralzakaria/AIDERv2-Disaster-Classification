@@ -1,0 +1,17 @@
+﻿model,class,clean_recall,corrupted_recall
+baseline,Earthquake,0.9512,0.5804
+baseline,Fire,0.9434,0.7726
+baseline,Flood,0.9768,0.8529
+baseline,Normal,0.9518,0.7073
+baseline_official,Earthquake,0.9498,0.592
+baseline_official,Fire,0.9771,0.8477
+baseline_official,Flood,0.9708,0.8053
+baseline_official,Normal,0.9616,0.7474
+degradation,Earthquake,0.9498,0.8685
+degradation,Fire,0.9159,0.9073
+degradation,Flood,0.9641,0.9345
+degradation,Normal,0.9217,0.8462
+eca,Earthquake,0.94,0.6177
+eca,Fire,0.9472,0.796
+eca,Flood,0.9774,0.8058
+eca,Normal,0.9504,0.7237

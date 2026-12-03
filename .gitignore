@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data: downloaded from Zenodo by scripts/download_data.py
+data/raw/
+data/zips/
+
+# Checkpoints: only the seed-0 best models of baseline and degradation are kept
+*.pt
+!outputs/runs/baseline/seed0/best.pt
+!outputs/runs/degradation/seed0/best.pt
+
+# Quick test runs and local delivery files
+outputs/runs/*_quick/
+Teslim/
+*.zip
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

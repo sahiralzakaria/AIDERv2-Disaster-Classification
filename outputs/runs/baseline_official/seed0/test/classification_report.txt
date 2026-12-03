@@ -1,0 +1,10 @@
+class        precision    recall        f1  support
+Earthquake      0.9224    0.9456    0.9339      239
+Fire            0.9883    0.9702    0.9792      436
+Flood           0.9607    0.9741    0.9674      502
+Normal          0.9725    0.9623    0.9673      477
+accuracy         0.9655
+macro_precision  0.9610
+macro_recall     0.9630
+macro_f1         0.9619
+weighted_f1      0.9656

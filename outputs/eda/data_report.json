@@ -1,0 +1,52 @@
+{
+  "total_images": 16723,
+  "counts": {
+    "test": {
+      "Earthquake": 239,
+      "Fire": 436,
+      "Flood": 502,
+      "Normal": 477
+    },
+    "train": {
+      "Earthquake": 1927,
+      "Fire": 3509,
+      "Flood": 4063,
+      "Normal": 3900
+    },
+    "val": {
+      "Earthquake": 239,
+      "Fire": 439,
+      "Flood": 505,
+      "Normal": 487
+    }
+  },
+  "width_min_median_max": [
+    224,
+    224,
+    224
+  ],
+  "height_min_median_max": [
+    224,
+    224,
+    224
+  ],
+  "most_common_sizes": [
+    [
+      "224x224",
+      16723
+    ]
+  ],
+  "colour_modes": {
+    "RGB": 16723
+  },
+  "exact_duplicate_groups": 32,
+  "exact_duplicate_groups_across_splits": 12,
+  "near_duplicate_queries_across_splits": {
+    "val->train": 343,
+    "test->train": 362,
+    "test->val": 109
+  },
+  "unreadable_files": [],
+  "unrecognised_files": [],
+  "unrecognised_count": 0
+}

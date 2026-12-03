@@ -1,0 +1,7 @@
+{
+  "clean_macro_f1": 0.9321503354484604,
+  "clean_weighted_f1": 0.9349375193661306,
+  "clean_accuracy": 0.9347037484885127,
+  "seen_types_macro_f1": 0.9132525662818036,
+  "held_out_types_macro_f1": 0.8312038576524198
+}
